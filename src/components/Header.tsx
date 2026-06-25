@@ -54,6 +54,11 @@ const Header = () => {
       description: 'Proactive patient care and unified records'
     },
     { 
+      name: 'Rural Health Transformation', 
+      href: '/rural-health', 
+      description: 'Seismic Connect for CMS RHT priorities'
+    },
+    { 
       name: 'Government & Education', 
       href: '/use-cases/sled', 
       description: 'Data-driven public service optimization'
