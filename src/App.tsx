@@ -59,7 +59,7 @@ const queryClient = new QueryClient();
 
 const AppContent = () => {
   const location = useLocation();
-  const isStandalone = location.pathname === "/rural-health";
+  const isStandalone = ["/rural-health", "/rht"].includes(location.pathname);
 
   return (
     <>
@@ -112,6 +112,7 @@ const AppContent = () => {
           <Route path="/products/data-coffee" element={<DataCoffee />} />
           <Route path="/products/seismic" element={<Seismic />} />
           <Route path="/rural-health" element={<RuralHealth />} />
+          <Route path="/rht" element={<RuralHealth />} />
           
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
