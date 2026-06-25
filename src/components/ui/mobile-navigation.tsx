@@ -48,6 +48,7 @@ const menuItems: MenuItem[] = [
     icon: Users,
     children: [
       { label: 'Healthcare', href: '/use-cases/healthcare' },
+      { label: 'Rural Health', href: '/rural-health' },
       { label: 'Finance', href: '/use-cases/finance' },
       { label: 'Enterprise', href: '/use-cases/enterprise' },
       { label: 'Retail', href: '/use-cases/retail' },

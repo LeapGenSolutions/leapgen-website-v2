@@ -51,6 +51,7 @@ const Footer = () => {
             <ul className="space-y-2">
               <li><Link to="/resources" className="text-gray-400 hover:text-white transition-colors">Resources</Link></li>
               <li><Link to="/resources/roi-calculator" className="text-gray-400 hover:text-white transition-colors">ROI Calculator</Link></li>
+              <li><Link to="/rural-health" className="text-gray-400 hover:text-white transition-colors">Rural Health</Link></li>
               <li><Link to="/customer-success" className="text-gray-400 hover:text-white transition-colors">Customer Success</Link></li>
               <li><Link to="/about" className="text-gray-400 hover:text-white transition-colors">About Us</Link></li>
               <li><Link to="/contact" className="text-gray-400 hover:text-white transition-colors">Contact</Link></li>
